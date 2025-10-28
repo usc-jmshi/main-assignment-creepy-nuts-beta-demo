@@ -1387,6 +1387,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: CollectibleManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1909542974571778639, guid: 4b7f05500271ed04b93993da9d0d8a55, type: 3}
+      propertyPath: depleteSpeed
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1909542974571778639, guid: 4b7f05500271ed04b93993da9d0d8a55, type: 3}
+      propertyPath: maxFogDensity
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1909542974571778639, guid: 4b7f05500271ed04b93993da9d0d8a55, type: 3}
+      propertyPath: minVisualDist
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5447099103128274903, guid: 4b7f05500271ed04b93993da9d0d8a55, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

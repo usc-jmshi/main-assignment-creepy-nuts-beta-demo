@@ -25,7 +25,9 @@ public class GameManager: MonoBehaviour {
 
         _playerController.GiveDash(PlayerController.MaxDashes);
 
-        _deathWall.Reset();
+    CollectibleManager.Instance.health = CollectibleManager.Instance.maxHP;
+
+    _deathWall.Reset();
   }
 
   private void Awake() {

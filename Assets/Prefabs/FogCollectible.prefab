@@ -121,4 +121,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a342acb6fd1b82b429209e6085780563, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rechargeAmount: 2
+  rechargeAmount: 20

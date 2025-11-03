@@ -65,6 +65,17 @@ public class PlatformManager: MonoBehaviour {
       + Random.value * platform.transform.lossyScale.z;
   }
 
+  public void Reset()
+  {
+    foreach (Platform platform in _platforms)
+    {
+      Destroy(platform.gameObject);
+    }
+
+    _platforms.Clear();
+    CreatePlatforms(-1);
+  }
+
   private void Start() {
     CreatePlatforms(-1);
   }

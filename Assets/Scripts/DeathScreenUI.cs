@@ -1,0 +1,68 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+
+public class DeathScreenUI : MonoBehaviour
+{
+    public static DeathScreenUI Instance { get; private set; }
+    public TextMeshProUGUI distanceText;
+    public TextMeshProUGUI timeText;
+    public TextMeshProUGUI scoreText;
+    public Button mainMenuButton;
+    public Button retryButton;
+
+    private void Start()
+    {
+        gameObject.SetActive(false);
+    }
+    
+    public void ShowDeathScreen()
+    {
+        if (gameObject.activeSelf == true)
+        {
+            gameObject.SetActive(false);
+        }
+        else
+        {
+            gameObject.SetActive(true);
+        } 
+    }
+
+    private void OnEnable()
+    {
+         Cursor.lockState = CursorLockMode.None;
+    }
+
+    //Need to get distnace and time from player. Maybe time in UI but distance tied to player x position
+    public void GameOver(float distance, float time)
+    {
+        ShowDeathScreen();
+        Time.timeScale = 0f;
+        distanceText.text = distance.ToString();
+        timeText.text = time.ToString();
+    }
+
+    public void ReturntoMainMenu()
+    {
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    public void RestartGame()
+    {
+        ShowDeathScreen();
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.None;
+        GameManager.Instance.Restart();
+    }
+    
+    
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+}

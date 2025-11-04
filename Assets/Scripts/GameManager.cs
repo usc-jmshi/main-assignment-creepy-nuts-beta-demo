@@ -10,23 +10,38 @@ public class GameManager: MonoBehaviour {
   [SerializeField]
   private Transform _startTransform;
 
-  public void Die(DeathCause cause = DeathCause.DeathWall) {
+  public void Die(DeathCause cause = DeathCause.DeathWall)
+  {
     Debug.Log($"Player died: {cause}");
-    
+
     if (DeathAnalytics.Instance != null)
       DeathAnalytics.Instance.RecordDeath(cause);
     else
       Debug.LogError("DeathAnalytics.Instance is null! Add DeathAnalytics component to scene.");
-    
-    NotificationUI.Instance.Notify("DEAD", Color.magenta);
 
-    _playerController.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
-    _playerController.transform.position = _startTransform.position;
 
-        _playerController.GiveDash(PlayerController.MaxDashes);
+    DeathScreenUI.Instance.GameOver(2, 2);
 
-        _deathWall.Reset();
+    //Commented out as working on new death screen for player
+
+    //NotificationUI.Instance.Notify("DEAD", Color.magenta);
+    // _playerController.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
+    // _playerController.transform.position = _startTransform.position;
+
+    // _playerController.GiveDash(PlayerController.MaxDashes);
+
+    // _deathWall.Reset();
   }
+  
+  public void Restart()
+    {
+      _playerController.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
+      _playerController.transform.position = _startTransform.position;
+
+      _playerController.GiveDash(PlayerController.MaxDashes);
+
+      _deathWall.Reset();
+    }
 
   private void Awake() {
     Instance = this;

@@ -10,6 +10,8 @@ public class CollectibleManager : MonoBehaviour
     public float maxHP = 100;
     public float health;
 
+    public GameObject player;
+
     void Init()
     {
         health = maxHP;
@@ -48,5 +50,10 @@ public class CollectibleManager : MonoBehaviour
     public void CreateCollectible(int index, Vector3 position)
     {
         CreateCollectible(index, position, Quaternion.identity);
+    }
+
+    public void Reset()
+    {
+        Init();
     }
 }

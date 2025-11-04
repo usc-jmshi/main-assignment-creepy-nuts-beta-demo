@@ -35,7 +35,16 @@ public class PlatformManager: MonoBehaviour {
 
         //Temporary code for collectible management
         if (Random.value <= 0.2f)
-            CollectibleManager.Instance.CreateCollectible(0, platform.transform.position + Vector3.up * 0.5f);
+        {
+            if(Random.value <= 0.8f)
+            {
+                CollectibleManager.Instance.CreateCollectible(0, platform.transform.position + Vector3.up * 0.5f);
+            }
+            else
+            {
+                CollectibleManager.Instance.CreateCollectible(1, platform.transform.position + Vector3.up * 0.5f);
+            }    
+        }      
   }
 
   private float GetNextXPos(Platform platform) {

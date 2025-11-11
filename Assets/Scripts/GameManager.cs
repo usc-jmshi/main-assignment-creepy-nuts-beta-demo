@@ -9,6 +9,11 @@ public class GameManager: MonoBehaviour {
   private PlayerController _playerController;
   [SerializeField]
   private Transform _startTransform;
+  //Variables to show score
+  [SerializeField]
+  private GameObject uI;
+  private float distance;
+  private float time;
 
   public void Die(DeathCause cause = DeathCause.DeathWall)
   {
@@ -20,7 +25,9 @@ public class GameManager: MonoBehaviour {
       Debug.LogError("DeathAnalytics.Instance is null! Add DeathAnalytics component to scene.");
 
 
-    DeathScreenUI.Instance.GameOver(2, 2);
+    distance = uI.GetComponent<UIScoreData>().distance;
+    time = uI.GetComponent<UIScoreData>().time;
+    DeathScreenUI.Instance.GameOver(distance, time);
 
     //Commented out as working on new death screen for player
 
@@ -45,5 +52,6 @@ public class GameManager: MonoBehaviour {
 
   private void Awake() {
     Instance = this;
+    
   }
 }

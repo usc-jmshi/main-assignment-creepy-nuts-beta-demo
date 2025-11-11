@@ -10,7 +10,7 @@ public class PauseBtn : MonoBehaviour
     {
         var root = GetComponent<UIDocument>().rootVisualElement;
         pauseButton = root.Q<Button>("pause-button");
-        pauseUI = FindObjectOfType<PauseScreen>(); // updated here too
+        pauseUI = FindFirstObjectByType<PauseScreen>(); // updated here too
 
         if (pauseButton != null)
         {

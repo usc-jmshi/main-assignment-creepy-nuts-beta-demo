@@ -7,6 +7,8 @@ public class StartTrigger : MonoBehaviour
 
     [SerializeField]
     private LegendUI legendUI;
+    [SerializeField]
+    private UIScoreData uIScoreData;
 
     private void Start()
     {
@@ -24,6 +26,10 @@ public class StartTrigger : MonoBehaviour
             if (legendUI != null)
             {
                 legendUI.HideLegend(); // Hide the legend when leaving the start zone
+            }
+            if (uIScoreData != null)
+            {
+                uIScoreData.StartStopTimer();               
             }
         }
     }

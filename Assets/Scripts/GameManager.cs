@@ -4,18 +4,18 @@ public class GameManager: MonoBehaviour {
   public static GameManager Instance { get; private set; }
 
   [SerializeField]
-  private DeathWall _deathWall;
+  protected DeathWall _deathWall;
   [SerializeField]
-  private PlayerController _playerController;
+  protected PlayerController _playerController;
   [SerializeField]
-  private Transform _startTransform;
+  protected Transform _startTransform;
   //Variables to show score
   [SerializeField]
-  private GameObject uI;
+  private UIScoreData uIScoreData;
   private float distance;
   private float time;
 
-  public void Die(DeathCause cause = DeathCause.DeathWall)
+  public virtual void Die(DeathCause cause = DeathCause.DeathWall)
   {
     Debug.Log($"Player died: {cause}");
 
@@ -24,20 +24,12 @@ public class GameManager: MonoBehaviour {
     else
       Debug.LogError("DeathAnalytics.Instance is null! Add DeathAnalytics component to scene.");
 
-
-    distance = uI.GetComponent<UIScoreData>().distance;
-    time = uI.GetComponent<UIScoreData>().time;
+    if (uIScoreData.TryGetComponent<UIScoreData>(out UIScoreData _))
+    {
+      distance = uIScoreData.GetComponent<UIScoreData>().distance;
+      time = uIScoreData.GetComponent<UIScoreData>().time;
+    }
     DeathScreenUI.Instance.GameOver(distance, time);
-
-    //Commented out as working on new death screen for player
-
-    //NotificationUI.Instance.Notify("DEAD", Color.magenta);
-    // _playerController.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
-    // _playerController.transform.position = _startTransform.position;
-
-    // _playerController.GiveDash(PlayerController.MaxDashes);
-
-    // _deathWall.Reset();
   }
   
   public void Restart()
@@ -49,11 +41,16 @@ public class GameManager: MonoBehaviour {
 
       PlatformManager.Instance.Reset();
       _deathWall.Reset();
-      CollectibleManager.Instance.Reset();
+    CollectibleManager.Instance.Reset();
+
+    distance = 0;
+    time = 0;
+      
     }
 
   private void Awake() {
     Instance = this;
-    
+    distance = 0;
+    time = 0;
   }
 }

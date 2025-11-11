@@ -47,7 +47,9 @@ public class GameManager: MonoBehaviour {
 
       _playerController.GiveDash(PlayerController.MaxDashes);
 
+      PlatformManager.Instance.Reset();
       _deathWall.Reset();
+      CollectibleManager.Instance.Reset();
     }
 
   private void Awake() {

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Platform: MonoBehaviour {
   public int Index { get; set; }
+  public int Lane { get; set; }
 
   [SerializeField]
   private MeshRenderer _mr;

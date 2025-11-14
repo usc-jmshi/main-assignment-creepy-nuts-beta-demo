@@ -32,7 +32,7 @@ public class UIScoreData : MonoBehaviour
         }
         if (distance <= 0){
             distanceText.text = "0";
-        }else if (distance >= maxDistance){
+        }else if (distance > maxDistance){
             distanceText.text = distance.ToString("0");
             maxDistance = distance;
         }

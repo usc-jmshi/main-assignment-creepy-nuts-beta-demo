@@ -39,8 +39,8 @@ public class DeathScreenUI : MonoBehaviour
     {
         ShowDeathScreen();
         Time.timeScale = 0f;
-        distanceText.text = distance.ToString();
-        timeText.text = time.ToString();
+        distanceText.text = distance.ToString("0");
+        timeText.text = time.ToString("0.00");
     }
 
     public void ReturntoMainMenu()

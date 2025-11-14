@@ -53,8 +53,14 @@ public class Tutorial_uiScript : MonoBehaviour{
                     text.text = "The Health Bar constantly decreases affecting how far you can see";
                     if (fogEffector.TryGetComponent(out FogEffector _))
                     {
-                        fogEffector.depleteSpeed = 10;
+                        fogEffector.depleteRate = 3;
                     }
+                    break;
+                }
+            case 6:
+                {
+                    //Tutorial for showing off collectables increase view distance
+                    text.text = "Collect orbs to refill your Health and see far again";
                     break;
                 }
             case -1:

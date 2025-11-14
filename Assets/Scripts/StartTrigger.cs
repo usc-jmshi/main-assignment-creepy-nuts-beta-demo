@@ -9,6 +9,8 @@ public class StartTrigger : MonoBehaviour
     private LegendUI legendUI;
     [SerializeField]
     private UIScoreData uIScoreData;
+    [SerializeField]
+    private FogEffector fogEffector;
 
     private void Start()
     {
@@ -30,6 +32,10 @@ public class StartTrigger : MonoBehaviour
             if (uIScoreData != null)
             {
                 uIScoreData.StartStopTimer();               
+            }
+            if (fogEffector != null)
+            {
+                fogEffector.StartDepletion();
             }
         }
     }

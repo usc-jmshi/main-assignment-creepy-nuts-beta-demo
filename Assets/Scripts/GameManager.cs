@@ -26,7 +26,7 @@ public class GameManager: MonoBehaviour {
 
     if (uIScoreData.TryGetComponent<UIScoreData>(out UIScoreData _))
     {
-      distance = uIScoreData.GetComponent<UIScoreData>().distance;
+      distance = uIScoreData.GetComponent<UIScoreData>().maxDistance;
       time = uIScoreData.GetComponent<UIScoreData>().time;
     }
     DeathScreenUI.Instance.GameOver(distance, time);

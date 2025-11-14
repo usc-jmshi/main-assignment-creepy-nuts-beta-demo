@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class FogEffector : CollectibleEffector
 {
-    public float depleteSpeed;
+    public float depleteRate;
+    private float depleteSpeed = 0;
     public Material fogMat;
     public float maxVisualDist = 100;
     public float minVisualDist = 10;
@@ -24,5 +25,10 @@ public class FogEffector : CollectibleEffector
         float percent = CollectibleManager.Instance.health / CollectibleManager.Instance.maxHP;
         fogMat.SetFloat("_DensityMultiplier", Mathf.Lerp(maxFogDensity, minFogDensity, percent));
         fogMat.SetFloat("_End", Mathf.Lerp(minVisualDist, maxVisualDist, percent));
+    }
+
+    public void StartDepletion()
+    {
+        depleteSpeed = depleteRate;
     }
 }

@@ -51,9 +51,13 @@ public class Tutorial_uiScript : MonoBehaviour{
                 {
                     //Starts showing off the healthbar and how it workds
                     text.text = "The Health Bar constantly decreases affecting how far you can see";
+                    //Reset Player Health to full health so they don;t get stuck
+                    
                     if (fogEffector.TryGetComponent(out FogEffector _))
                     {
                         fogEffector.depleteRate = 3;
+                        fogEffector.StartDepletion();
+                        Debug.Log("Changed to 3 deplete");
                     }
                     break;
                 }
@@ -61,6 +65,16 @@ public class Tutorial_uiScript : MonoBehaviour{
                 {
                     //Tutorial for showing off collectables increase view distance
                     text.text = "Collect orbs to refill your Health and see far again";
+                    break;
+                }
+            case 7:
+                {
+                    text.text = "Enemies ahead. Avoid them or be thrown!";
+                    break;
+                }
+            case 8:
+                {
+                    text.text = "Its coming. Reach the end";
                     break;
                 }
             case -1:

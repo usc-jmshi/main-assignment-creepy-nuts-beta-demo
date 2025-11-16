@@ -29,7 +29,7 @@ public class PlayerController: MonoBehaviour {
     //private bool _grounded;
     private int _dashesLeft = MaxDashes;
     private Coroutine _dashRefillCoroutine;
-    private float _dashRefillTimer;
+    private float _dashRefillTimer = 0;
     private bool _canDash = true;
 
   public void Move(Vector3 dir, float dT) {
@@ -80,12 +80,13 @@ public class PlayerController: MonoBehaviour {
     {
         while (_dashesLeft < MaxDashes)
         {
-            _dashRefillTimer = 0;
+            
             while (_dashRefillTimer < DashRefillDuration)
             {
                 yield return null;
                 _dashRefillTimer += Time.deltaTime;
             }
+            _dashRefillTimer = 0;
             GiveDash(1);
         }
 

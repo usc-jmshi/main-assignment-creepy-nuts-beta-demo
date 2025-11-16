@@ -20,7 +20,7 @@ public class Platform: MonoBehaviour {
     _mr.enabled = _lightType == LightManager.Instance.LightType;
   }
 
-  private void Awake() {
+  private void Start() {
     LightManager.Instance.LightTypeSet += OnLightSet;
     
     if (manualLight == true){

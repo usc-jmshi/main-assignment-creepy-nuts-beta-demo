@@ -1,37 +1,22 @@
-<ui:UXML
-    xmlns:ui="UnityEngine.UIElements"
-    xmlns:uie="UnityEditor.UIElements">
-    
-    <Style src="project://database/Assets/UI/PlayerDiesUIT.uss" />
-
-    <ui:VisualElement name="death-container">
-        
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/PlayerDiesUIT.uss?fileID=7433441132597879392&amp;guid=34fb67c9d7d0340459e995599e3184bc&amp;type=3#PlayerDiesUIT" />
+    <ui:VisualElement name="death-container" style="right: auto; bottom: auto; top: 50%; left: 50%; position: absolute;">
         <ui:Label name="death-title" text="YOU DIED" />
-
         <ui:VisualElement name="death-stats">
-            
             <ui:VisualElement class="stat-row">
-                <ui:Label class="stat-label" text="Distance:" />
+                <ui:Label text="Distance:" class="stat-label" />
                 <ui:Label name="distance-value" text="0" />
             </ui:VisualElement>
-
             <ui:VisualElement class="stat-row">
-                <ui:Label class="stat-label" text="Time:" />
+                <ui:Label text="Time:" class="stat-label" />
                 <ui:Label name="time-value" text="0.00" />
             </ui:VisualElement>
-
             <ui:Label name="score-title" text="SCORE" />
             <ui:Label name="score-value" text="0" />
-
         </ui:VisualElement>
-
         <ui:VisualElement name="death-buttons">
-
             <ui:Button name="main-menu-btn" text="Main Menu" />
             <ui:Button name="retry-btn" text="Play Again" />
-
         </ui:VisualElement>
-
     </ui:VisualElement>
-
 </ui:UXML>

@@ -3174,6 +3174,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 53461123307303691, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1137417696951120217, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: player
       value: 
@@ -3190,17 +3194,25 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1012663989}
+    - target: {fileID: 2072704522501348385, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2322477516082740157, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2322477516082740157, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2322477516082740157, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5023485183181324502, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6412322036283821185, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3244,7 +3256,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7931977899914755438, guid: 9e97314955fb21647932a276bc8b0f56, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

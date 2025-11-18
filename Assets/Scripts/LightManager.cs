@@ -10,11 +10,18 @@ public class LightManager: MonoBehaviour {
 
   [SerializeField]
   private Light _playerLight;
+  private Boolean canSwitch;
+  private float timetoSwitch;
+  private float switchDelay;
 
 public void ToggleLight()
     {
+      if (canSwitch){
         SetLightType(LightType == LightType.Red ? LightType.Blue : LightType.Red);
         DeathAnalytics.Instance?.RecordColorSwitch();
+        canSwitch = false;
+        timetoSwitch = 0;
+      }
     }
 
   private void SetLightType(LightType lightType) {
@@ -45,5 +52,30 @@ public void ToggleLight()
     Instance = this;
 
     SetLightType(LightType);
+    canSwitch = true;
+    switchDelay = 1;
   }
+
+    private void Update()
+    {
+      CheckCanSwitch();   
+
+    }
+
+    private void CheckCanSwitch()
+    {
+        if (canSwitch)
+        {
+            return;
+        }
+
+        if (timetoSwitch < switchDelay)
+        {
+            timetoSwitch += Time.deltaTime;
+        }
+        else
+        {
+            canSwitch = true;
+        }
+    }
 }

@@ -13,6 +13,10 @@ public class Tutorial_TriggerZones : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        if (other.tag != "Player")
+        {
+            return;
+        }
         currentZPos = transform.position.z;
         spawnPoint.transform.position = new Vector3(spawnPoint.transform.position.x, spawnPoint.transform.position.y, currentZPos);
 
@@ -20,6 +24,10 @@ public class Tutorial_TriggerZones : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
+        if (other.tag != "Player")
+        {
+            return;
+        }
         if (gameObject.GetComponent<Tutorial_uiScript>().zoneInt != lastZone)
         {
             return;

@@ -14,11 +14,19 @@ public class Tutorial_uiScript : MonoBehaviour{
 
     private void OnTriggerEnter(Collider other)
     {
+        if (other.tag != "Player")
+        {
+            return;
+        }
         changeText(zoneInt);
     }
 
     private void OnTriggerExit(Collider other)
     {
+        if (other.tag != "Player")
+        {
+            return;
+        }
         changeText(-1);
     }
 

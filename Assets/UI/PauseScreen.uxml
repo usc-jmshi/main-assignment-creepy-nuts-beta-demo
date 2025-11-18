@@ -10,7 +10,8 @@
 
             <ui:Button name="resume-button" class="pause-button" text="Resume" />
             <ui:Button name="main-menu" class="pause-button" text="Main Menu" />
-
+            <ui:Label name="mouse-sensitivity-label" text="Mouse Sensitivity" />
+            <ui:Slider name="mouse-sensitivity-slider" low-value="1" high-value="10" page-size="0" value="5" />
         </ui:VisualElement>
 
     </ui:VisualElement>

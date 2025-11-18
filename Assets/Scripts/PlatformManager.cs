@@ -31,7 +31,7 @@ public class PlatformManager: MonoBehaviour {
     _platforms.Add(platform);
 
         //Temporary code for collectible management
-        if (Random.value <= 0.4f)
+        if (Random.value <= CollectibleManager.Instance.spawnChance)
         {
             if(Random.value <= 0.8f)
             {

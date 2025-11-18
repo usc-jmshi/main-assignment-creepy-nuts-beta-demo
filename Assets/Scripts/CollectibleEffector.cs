@@ -10,7 +10,7 @@ public class CollectibleEffector : MonoBehaviour
     private void Start()
     {
         Debug.Log("Start");
-        if(!CollectibleManager.Instance.effectors.Contains(this))
+        if (!CollectibleManager.Instance.effectors.Contains(this))
             CollectibleManager.Instance.effectors.Add(this);
     }
 

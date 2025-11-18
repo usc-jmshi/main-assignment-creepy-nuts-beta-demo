@@ -61,6 +61,7 @@ public class EnemyCollectible : MonoBehaviour, Collectible
     {
         if (other.GetComponent<DeathWall>() != null || other.GetComponent<CollectibleController>() != null)
         {
+            CollectibleManager.Instance.instantObj.Remove(gameObject);
             Destroy(gameObject);
         }
 

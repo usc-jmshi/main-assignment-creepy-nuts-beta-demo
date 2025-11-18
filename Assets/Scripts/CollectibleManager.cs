@@ -10,14 +10,22 @@ public class CollectibleManager : MonoBehaviour
     public float maxHP = 100;
     public float health;
 
-    public float spawnChance;
+    [Range(0,1)]
+    public float spawnChance = 0.5f;
     public GameObject player;
 
-    private List<GameObject> instantObj;
+    public List<GameObject> instantObj;
 
     void Init()
     {
         health = maxHP;
+
+        for(int i = 0; i < instantObj.Count; i++)
+        {
+            GameObject existOne = instantObj[0];
+            instantObj.RemoveAt(0);
+            Destroy(existOne);
+        }
     }
 
     private void Awake()
@@ -47,6 +55,7 @@ public class CollectibleManager : MonoBehaviour
         {
             var obj = Instantiate(cObjects[index], position, rotation);
             obj.GetComponent<Collectible>().OnSpawn();
+            instantObj.Add(obj);
         }
             
     }

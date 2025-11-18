@@ -720,6 +720,7 @@ GameObject:
   - component: {fileID: 556663578}
   - component: {fileID: 556663577}
   - component: {fileID: 556663576}
+  - component: {fileID: 556663580}
   m_Layer: 0
   m_Name: LeftWall
   m_TagString: Untagged
@@ -817,6 +818,33 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1615045730}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+--- !u!54 &556663580
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 556663575}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &561171365
 GameObject:
   m_ObjectHideFlags: 0
@@ -1507,6 +1535,7 @@ GameObject:
   - component: {fileID: 1276261790}
   - component: {fileID: 1276261789}
   - component: {fileID: 1276261788}
+  - component: {fileID: 1276261792}
   m_Layer: 0
   m_Name: RightWall
   m_TagString: Untagged
@@ -1604,6 +1633,33 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1615045730}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
+--- !u!54 &1276261792
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276261787}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &1277766443
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3193,9 +3249,37 @@ PrefabInstance:
       value: 97
       objectReference: {fileID: 0}
     - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: health
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
       propertyPath: player
       value: 
       objectReference: {fileID: 429771650}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: spawnChance
+      value: 0.147
+      objectReference: {fileID: 0}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: cObjects.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: effectors.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: 'cObjects.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3961283566042382608, guid: e830573349d050b4a9db6f982405a28c, type: 3}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: 'cObjects.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3961283566042382608, guid: de4eb0deecb8465479221c45720b7b2e, type: 3}
+    - target: {fileID: 6511513529409058850, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
+      propertyPath: 'effectors.Array.data[0]'
+      value: 
+      objectReference: {fileID: 679570762}
     - target: {fileID: 6883948066276974151, guid: 3c0166688e9aeb640a3de9bc31154349, type: 3}
       propertyPath: s
       value: 

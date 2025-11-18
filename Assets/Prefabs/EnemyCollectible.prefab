@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 6378003875861810959}
   - component: {fileID: 6392947504680845796}
   - component: {fileID: 2143550936765398583}
-  - component: {fileID: 6162876410041672644}
   - component: {fileID: -4813525300287687783}
+  - component: {fileID: 393277427893615558}
   m_Layer: 0
   m_Name: EnemyCollectible
   m_TagString: Untagged
@@ -42,7 +42,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3961283566042382608}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!23 &2143550936765398583
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -88,8 +88,25 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6162876410041672644
-BoxCollider:
+--- !u!114 &-4813525300287687783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3961283566042382608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cf30213f291aa240be513f942997588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pushDistance: 200
+  detectableDistance: 10
+  moveDir: 0
+  minSpeed: 2
+  maxSpeed: 5
+--- !u!135 &393277427893615558
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -107,19 +124,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &-4813525300287687783
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3961283566042382608}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9cf30213f291aa240be513f942997588, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pushDistance: 200
-  detectableDistance: 10

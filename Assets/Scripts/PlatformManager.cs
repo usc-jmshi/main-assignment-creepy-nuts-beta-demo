@@ -25,13 +25,13 @@ public class PlatformManager: MonoBehaviour {
     Platform platform = Instantiate(_platformPrefab);
     platform.SetLightType((LightType) Random.Range(0, Enum.GetValues(typeof(LightType)).Length));
     platform.Index = _platforms.Count;
-    platform.transform.position = new(GetNextXPos(platform), GetNextYPos(), GetNextZPos(platform));
     platform.transform.SetParent(transform);
+    platform.transform.localPosition = new(GetNextXPos(platform), GetNextYPos(), GetNextZPos(platform));
     platform.name = $"Platform{platform.Index}";
     _platforms.Add(platform);
 
         //Temporary code for collectible management
-        if (Random.value <= 0.4f)
+        if (Random.value <= CollectibleManager.Instance.spawnChance)
         {
             if(Random.value <= 0.8f)
             {
@@ -48,7 +48,7 @@ public class PlatformManager: MonoBehaviour {
     int laneIndex;
     if (_platforms.Count == 0)
     {
-      laneIndex = Random.Range(0, NumLanes);
+      laneIndex = NumLanes / 2;
     }
     else
     {
@@ -70,7 +70,7 @@ public class PlatformManager: MonoBehaviour {
       return 0f;
     }
 
-    return _platforms[_platforms.Count - 1].transform.position.z + 0.5f * (_platforms[_platforms.Count - 1].transform.lossyScale.z + platform.transform.lossyScale.z)
+    return _platforms[_platforms.Count - 1].transform.localPosition.z + 0.5f * (_platforms[_platforms.Count - 1].transform.lossyScale.z + platform.transform.lossyScale.z)
       + Random.value * platform.transform.lossyScale.z;
   }
 

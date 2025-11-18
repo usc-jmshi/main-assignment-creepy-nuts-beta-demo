@@ -31,7 +31,29 @@ public class GameManager: MonoBehaviour {
     }
     DeathScreenUI.Instance.GameOver(distance, time);
   }
-  
+  // public virtual void Die(DeathCause cause = DeathCause.DeathWall)
+  // {
+  //     Debug.Log($"Player died: {cause}");
+
+  //     if (DeathAnalytics.Instance != null)
+  //         DeathAnalytics.Instance.RecordDeath(cause);
+  //     else
+  //         Debug.LogError("DeathAnalytics.Instance is null! Add DeathAnalytics component to scene.");
+
+  //     // Get distance & time from ScoreUI (UI Toolkit version)
+  //     ScoreUI scoreUI = FindObjectOfType<ScoreUI>();
+  //     float distance = 0f;
+  //     float time = 0f;
+
+  //     if (scoreUI != null)
+  //     {
+  //         distance = scoreUI.maxDistance;
+  //         time = scoreUI.time;
+  //     }
+
+  //     // CALL THE NEW UI TOOLKIT DEATH SCREEN
+  //     PlayerDiesUI.Instance.GameOver(distance, time);
+  // }
   public void Restart()
     {
       _playerController.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;

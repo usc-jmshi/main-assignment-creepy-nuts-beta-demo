@@ -8,6 +8,7 @@ public class PauseScreen : MonoBehaviour
     private Label pauseTitle;
     private Button resumeButton;
     private Button mainMenuButton;
+  private Slider mouseSensitivitySlider;
     private bool isPaused = false;
 
     private void OnEnable()
@@ -18,6 +19,7 @@ public class PauseScreen : MonoBehaviour
         resumeButton = root.Q<Button>("resume-button");
 
         mainMenuButton = root.Q<Button>("main-menu");
+    mouseSensitivitySlider = root.Q<Slider>("mouse-sensitivity-slider");
 
         if (pauseTitle != null)
             pauseTitle.text = "Paused";
@@ -35,6 +37,14 @@ public class PauseScreen : MonoBehaviour
 
         if (pauseContainer != null)
             pauseContainer.style.display = DisplayStyle.None;
+
+        if (mouseSensitivitySlider != null)
+    {
+      mouseSensitivitySlider.RegisterCallback<ChangeEvent<float>>((evt) =>
+      {
+        PlayerController.Instance.SetSensitivity(evt.newValue);
+      });
+    }
     }
 
     private void Update()

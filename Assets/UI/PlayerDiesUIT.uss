@@ -1,0 +1,89 @@
+/* Main panel */
+#death-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    background-color: rgba(0, 0, 0, 0.80);
+    border-radius: 12px;
+    border: 2px solid #ff4444;
+
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Title */
+#death-title {
+    color: #ff4444;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Stats section */
+#death-stats {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+    align-items: center;
+}
+
+.stat-row {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.stat-label {
+    color: white;
+    font-size: 20px;
+}
+
+#distance-value,
+#time-value,
+#score-value {
+    color: #00e5ff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* SCORE LABEL */
+#score-title {
+    font-size: 24px;
+    color: white;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Button layout */
+#death-buttons {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    margin-top: 14px;
+    gap: 20px;
+}
+
+/* Button style */
+button {
+    width: 150px;
+    height: 44px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background-color: #222;
+    border: 2px solid #ff4444;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+button:hover {
+    background-color: #ff4444;
+    border-color: #ffffff;
+    color: #000;
+}

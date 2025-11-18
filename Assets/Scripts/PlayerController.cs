@@ -9,7 +9,7 @@ public class PlayerController: MonoBehaviour {
     public float DashRefillPercentage => Mathf.Clamp(_dashRefillTimer / DashRefillDuration, 0, 1);
 
   private const float MoveSpeed = 5f;
-  private const float LookSpeed = 0.1f;
+  private const float LookSpeed = 0.02f;
   //private const float JumpSpeed = 5f;
   private const float VLookLimit = 60f;
   private const float DashDuration = 0.1f;
@@ -31,6 +31,12 @@ public class PlayerController: MonoBehaviour {
     private Coroutine _dashRefillCoroutine;
     private float _dashRefillTimer = 0;
     private bool _canDash = true;
+  private float _mouseSensitivity = 5f;
+
+  public void SetSensitivity(float newVal)
+  {
+    _mouseSensitivity = newVal;
+  }
 
   public void Move(Vector3 dir, float dT) {
     Matrix4x4 localToWorldDir = new(transform.right, Vector4.zero, transform.forward, Vector4.zero);
@@ -39,7 +45,7 @@ public class PlayerController: MonoBehaviour {
   }
 
   public void Look(Vector2 dir) {
-    Vector2 dLook = LookSpeed * dir;
+    Vector2 dLook = _mouseSensitivity * LookSpeed * dir;
     _currPitchEulerAngles.x -= dLook.y;
     _currYawEulerAngles.y += dLook.x;
     _currPitchEulerAngles.x = Mathf.Clamp(_currPitchEulerAngles.x, -VLookLimit, VLookLimit);

@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="project://database/Assets/UI/ScoreUI.uss" />
+
+    <ui:VisualElement name="score-container">
+
+        <ui:VisualElement class="score-row">
+            <ui:Label name="distance-label" text="Distance" />
+            <ui:Label name="distance-value" text="0" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="score-row">
+            <ui:Label name="time-label" text="Time" />
+            <ui:Label name="time-value" text="0.00" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

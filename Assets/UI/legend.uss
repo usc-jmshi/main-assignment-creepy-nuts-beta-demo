@@ -1,7 +1,7 @@
 #legend-container {
     position: absolute;
-    top: 40px;
-    right: 40px;
+    bottom: 40px;
+    left: 40px;
     width: 250px;
     background-color: rgba(0, 0, 0, 0.7);
     border: 2px solid #00BCD4;

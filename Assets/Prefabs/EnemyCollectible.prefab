@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6392947504680845796}
   - component: {fileID: 2143550936765398583}
   - component: {fileID: 6162876410041672644}
-  - component: {fileID: -9032053251203413163}
+  - component: {fileID: -4813525300287687783}
   m_Layer: 0
   m_Name: EnemyCollectible
   m_TagString: Untagged
@@ -109,7 +109,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &-9032053251203413163
+--- !u!114 &-4813525300287687783
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -121,5 +121,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9cf30213f291aa240be513f942997588, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pushDistance: 10
+  pushDistance: 200
   detectableDistance: 10

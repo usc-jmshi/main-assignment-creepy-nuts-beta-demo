@@ -10,7 +10,10 @@ public class CollectibleManager : MonoBehaviour
     public float maxHP = 100;
     public float health;
 
+    public float spawnChance;
     public GameObject player;
+
+    private List<GameObject> instantObj;
 
     void Init()
     {
@@ -42,7 +45,8 @@ public class CollectibleManager : MonoBehaviour
     {
         if(index < cObjects.Count)
         {
-            Instantiate(cObjects[index], position, rotation);
+            var obj = Instantiate(cObjects[index], position, rotation);
+            obj.GetComponent<Collectible>().OnSpawn();
         }
             
     }

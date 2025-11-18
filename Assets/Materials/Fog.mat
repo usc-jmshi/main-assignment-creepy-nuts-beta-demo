@@ -109,12 +109,12 @@ Material:
     - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
-    - _DensityMultiplier: 0.11115301
+    - _DensityMultiplier: 0.10930953
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _End: 97.35116
+    - _End: 97.78899
     - _EnvironmentReflections: 1
     - _FallOffScale: 4
     - _GlossMapScale: 0

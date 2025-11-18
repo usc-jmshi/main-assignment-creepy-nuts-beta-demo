@@ -1350,7 +1350,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1029563474}
-  manualLight: 0
+  manualLight: 1
 --- !u!1001 &234572978
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2008,7 +2008,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 914384002}
-  manualLight: 0
+  manualLight: 1
 --- !u!4 &310973138 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8426190831001639183, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -2311,7 +2311,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1530092982}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &411261684 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5856313337433189062, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -3856,7 +3856,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 694259042}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &761302565
 GameObject:
   m_ObjectHideFlags: 0
@@ -4444,7 +4444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 667236118}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &833556081
 GameObject:
   m_ObjectHideFlags: 0
@@ -4767,7 +4767,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 338847125}
-  manualLight: 0
+  manualLight: 1
 --- !u!23 &873678053 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 5802036208036331210, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -5701,7 +5701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 119477858}
-  manualLight: 1
+  manualLight: 0
 --- !u!23 &1029563474 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 5802036208036331210, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -7168,7 +7168,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 74145078}
-  manualLight: 1
+  manualLight: 0
 --- !u!1001 &1397347887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7399,7 +7399,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1978955474}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &1458162244
 GameObject:
   m_ObjectHideFlags: 0
@@ -7502,7 +7502,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 798982394}
-  manualLight: 1
+  manualLight: 0
 --- !u!1001 &1489845775
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8251,7 +8251,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1373735185}
-  manualLight: 0
+  manualLight: 1
 --- !u!1001 &1603259104
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9093,7 +9093,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 443051486}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &1746962106 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5856313337433189062, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -9379,7 +9379,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 597816289}
-  manualLight: 0
+  manualLight: 1
 --- !u!1001 &1807587980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10562,7 +10562,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1170964335}
-  manualLight: 0
+  manualLight: 1
 --- !u!1 &1999152186 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5856313337433189062, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}
@@ -10645,7 +10645,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _mr: {fileID: 1354564106}
-  manualLight: 1
+  manualLight: 0
 --- !u!1 &2050228813 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5856313337433189062, guid: 7215a49b95ce8a244bb6d4bb8db567f4, type: 3}

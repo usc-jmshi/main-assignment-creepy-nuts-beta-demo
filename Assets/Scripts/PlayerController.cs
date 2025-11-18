@@ -8,8 +8,12 @@ public class PlayerController: MonoBehaviour {
     public int DashesLeft => _dashesLeft;
     public float DashRefillPercentage => Mathf.Clamp(_dashRefillTimer / DashRefillDuration, 0, 1);
 
-  private const float MoveSpeed = 5f;
-  private const float LookSpeed = 0.02f;
+//private const float MoveSpeed = 5f;
+private const float LookSpeed = 0.02f;
+    [SerializeField] public float startMoveSpeed = 5f;
+    [SerializeField] public float maxMoveSpeed = 10f;
+    [SerializeField] public float moveAccelerateRate = 0.5f;
+    [SerializeField] public float _currentMoveSpeed;
   //private const float JumpSpeed = 5f;
   private const float VLookLimit = 60f;
   private const float DashDuration = 0.1f;
@@ -40,7 +44,7 @@ public class PlayerController: MonoBehaviour {
 
   public void Move(Vector3 dir, float dT) {
     Matrix4x4 localToWorldDir = new(transform.right, Vector4.zero, transform.forward, Vector4.zero);
-    Vector3 dR = localToWorldDir * dir.normalized * MoveSpeed * dT;
+    Vector3 dR = localToWorldDir * dir.normalized * _currentMoveSpeed * dT;
     _rb.MovePosition(_rb.position + dR);
   }
 
@@ -119,7 +123,16 @@ public class PlayerController: MonoBehaviour {
     _currYawRot = transform.localRotation;
     _currPitchEulerAngles = _currPitchRot.eulerAngles;
     _currYawEulerAngles = _currYawRot.eulerAngles;
+    _currentMoveSpeed = startMoveSpeed;
   }
+
+    private void Update()
+    {
+        if (_currentMoveSpeed < maxMoveSpeed)
+        {
+            _currentMoveSpeed += moveAccelerateRate * Time.deltaTime;
+        }
+    }
 
     private void OnCollisionStay(Collision collision)
     {

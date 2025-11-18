@@ -56,6 +56,7 @@ public class DeathScreenUI : MonoBehaviour
         ShowDeathScreen();
         Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = false;
         GameManager.Instance.Restart();
     }
     

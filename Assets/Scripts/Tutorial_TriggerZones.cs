@@ -1,9 +1,13 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Tutorial_TriggerZones : MonoBehaviour
 {
     private float currentZPos;
     public GameObject spawnPoint;
+    private int lastZone = 8;
+    [SerializeField]
+    private DeathWall _deathWall;
 
 
 
@@ -12,6 +16,17 @@ public class Tutorial_TriggerZones : MonoBehaviour
         currentZPos = transform.position.z;
         spawnPoint.transform.position = new Vector3(spawnPoint.transform.position.x, spawnPoint.transform.position.y, currentZPos);
 
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (gameObject.GetComponent<Tutorial_uiScript>().zoneInt != lastZone)
+        {
+            return;
+        }
+        if (_deathWall != null){
+            _deathWall.Moving = true;
+        }
     }
     
     

@@ -1,0 +1,31 @@
+#score-container {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    padding: 10px 14px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+    border: 1px solid #00BCD4;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.score-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#distance-label,
+#time-label {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#distance-value,
+#time-value {
+    color: #00E5FF;
+    font-size: 18px;
+    font-weight: 700;
+}

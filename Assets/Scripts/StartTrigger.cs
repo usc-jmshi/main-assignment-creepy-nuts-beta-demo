@@ -8,7 +8,9 @@ public class StartTrigger : MonoBehaviour
     [SerializeField]
     private LegendUI legendUI;
     [SerializeField]
-    private UIScoreData uIScoreData;
+    private ScoreUI scoreUI;
+    // [SerializeField]
+    // private UIScoreData uIScoreData;
     [SerializeField]
     private FogEffector fogEffector;
 
@@ -29,9 +31,13 @@ public class StartTrigger : MonoBehaviour
             {
                 legendUI.HideLegend(); // Hide the legend when leaving the start zone
             }
-            if (uIScoreData != null)
+            // if (uIScoreData != null)
+            // {
+            //     uIScoreData.StartStopTimer();               
+            // }
+            if (scoreUI != null)
             {
-                uIScoreData.StartStopTimer();               
+                scoreUI.StartStopTimer();               
             }
             if (fogEffector != null)
             {

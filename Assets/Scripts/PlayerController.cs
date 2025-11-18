@@ -42,6 +42,9 @@ public class PlayerController: MonoBehaviour {
     Matrix4x4 localToWorldDir = new(transform.right, Vector4.zero, transform.forward, Vector4.zero);
     Vector3 dR = localToWorldDir * dir.normalized * MoveSpeed * dT;
     _rb.MovePosition(_rb.position + dR);
+    
+    // Track distance for analytics
+    DeathAnalytics.Instance?.UpdateDistance(_rb.position.z);
   }
 
   public void Look(Vector2 dir) {

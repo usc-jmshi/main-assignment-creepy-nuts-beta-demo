@@ -25,6 +25,10 @@ public class FogEffector : CollectibleEffector
         float percent = CollectibleManager.Instance.health / CollectibleManager.Instance.maxHP;
         fogMat.SetFloat("_DensityMultiplier", Mathf.Lerp(maxFogDensity, minFogDensity, percent));
         fogMat.SetFloat("_End", Mathf.Lerp(minVisualDist, maxVisualDist, percent));
+        
+        // Track visibility for analytics (good visibility when percent > 0.5)
+        bool isVisible = percent > 0.5f;
+        DeathAnalytics.Instance?.SetVisibility(isVisible);
     }
 
     public void StartDepletion()
